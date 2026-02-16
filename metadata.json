@@ -1,0 +1,7 @@
+{
+  "name": "Digital School Register",
+  "description": "A digital replica of the classic school admission and withdrawal register with spreadsheet capabilities, sorting, export, and AI insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
